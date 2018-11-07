@@ -1,3 +1,0 @@
--[[Forms]]
- -[[Forms#ReactiveForms]]
- -[[Forms#Template-driven forms]]
