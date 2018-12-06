@@ -35,7 +35,7 @@ The main target of this workshop is to teach Angular architecture and other impo
   - Effects
 * Tips and testing
 
-### Best practices Workshop
+### Best practices WorkShop
 * Change detection
 * TBD
 
