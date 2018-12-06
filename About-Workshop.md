@@ -3,20 +3,30 @@ The main target of this workshop is to teach Angular architecture and other impo
 ## Temary
 ### Angular Core WorkShop
 * Fundamentals
+* Typescript
 * Angular CLI
 * Modules
 * Components
    - Dumb Components
    - Smart Components
+* Directives
+   - Custom
+   - Structural
+   - Attributes
+* Pipes
+* Components Styling
 * Services
    - DI
    - RxJS (basic)
-   - HTTP requests
+   - HTTP requests (interceptors)
+* Routing
+* Forms
+   - Validators
 * Testing
    - Jasmine (basic)
    
  ### NGRX WorkShop
-* Inmutability / Pure functions
+* Immutability / Pure functions
 * What is redux?
 * What is NGRx?
    - The store
