@@ -7,33 +7,35 @@ The main target of this workshop is to teach Angular architecture and other impo
 * Angular CLI
 * Modules
 * Components
-   - Dumb Components
-   - Smart Components
+  - Dumb Components
+  - Smart Components
 * Directives
-   - Custom
-   - Structural
-   - Attributes
+  - Custom
+  - Structural
+  - Attributes
 * Pipes
 * Components Styling
 * Services
-   - DI
-   - RxJS (basic)
-   - HTTP requests (interceptors)
+  - DI
+  - RxJS (basic)
+  - HTTP requests (interceptors)
 * Routing
 * Forms
-   - Validators
+  - Validators
 * Testing
-   - Jasmine (basic)
+  - Jasmine (basic)
    
  ### NGRX WorkShop
 * Immutability / Pure functions
 * What is redux?
 * What is NGRx?
-   - The store
-   - Actions
-   - Reducers
-   - Effects
+  - The store
+  - Actions
+  - Reducers
+  - Effects
 * Tips and testing
 
-### Best practices
+### Best practices Workshop
+* Change detection
+* TBD
 
