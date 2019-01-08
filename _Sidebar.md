@@ -1,5 +1,7 @@
 <details>
   <summary>Workshop 1</summary>
+* [Angular Version X](https://angular.io/) 
+* [Angular Version X](https://angular.io/) 
 </details>
 
 <details>
